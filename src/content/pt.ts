@@ -94,7 +94,7 @@ export const pt: Copy = {
   },
   role: "Engenheiro de Software Backend",
   bio: [
-    "Engenheiro de software com 4+ anos de experiência (desde 2022), com foco em backend: Java (Spring Boot), Go, microsserviços e APIs REST/gRPC. Atuo em modernização de sistemas legados, liderança técnica e IA aplicada, com agentes de LLM em produção.",
+    "Engenheiro de software com 4+ anos de experiência, com foco em backend: Java (Spring Boot), Go, microsserviços e APIs REST/gRPC. Atuo em modernização de sistemas legados, liderança técnica e IA aplicada, com agentes de LLM em produção.",
     "Desde junho de 2026, sou Engenheiro de Software Sênior na S4E e lidero tecnicamente um time de 5 pessoas na modernização de um ERP legado: AS-IS/TO-BE, arquitetura-alvo, ADRs e contratos de API. Antes, no Colégio Christus, fui de estagiário a Desenvolvedor Full Stack II e projetei microsserviços do Exitus, ecossistema educacional multi-tenant com 12 módulos que atende cerca de 11 mil alunos no Christus e em outras 3 escolas. Bacharel em Ciência da Computação e mestrando em Informática Aplicada na UNIFOR (2026–2027), com pesquisa em alometria de bacias hidrográficas.",
   ],
   now: [
@@ -296,7 +296,7 @@ export const pt: Copy = {
       ],
     },
     {
-      period: "jan/2023 — set/2024",
+      period: "out/2023 — set/2024",
       role: "Desenvolvedor de Software Full Stack I",
       org: "Colégio Christus",
       points: [
@@ -305,13 +305,13 @@ export const pt: Copy = {
       ],
     },
     {
-      period: "abr/2022 — jan/2023",
+      period: "abr/2022 — set/2023",
       role: "Estagiário de Desenvolvimento de Software",
       org: "Colégio Christus",
       points: [
         "Otimizei APIs REST (Spring Boot) e consultas PostgreSQL em endpoints de alto volume.",
         "Entreguei funcionalidades com Angular, React e Vue em ciclos quinzenais, validadas pelos stakeholders.",
-        "Efetivado como Desenvolvedor Full Stack I em jan/2023.",
+        "Efetivado como Desenvolvedor Full Stack I em out/2023.",
       ],
     },
     {
@@ -320,6 +320,14 @@ export const pt: Copy = {
       org: "Sandie",
       points: [
         "Em paralelo ao Colégio Christus, criei e mantive o site da Sandie de ponta a ponta: design, front-end e back-end, hospedagem, SEO técnico, desempenho, responsividade e suporte.",
+      ],
+    },
+    {
+      period: "a partir de mar/2021",
+      role: "Desenvolvedor (Freelance)",
+      org: "Freelance",
+      points: [
+        "Trabalhos como desenvolvedor freelancer antes de entrar no Colégio Christus.",
       ],
     },
   ],
@@ -333,9 +341,10 @@ export const pt: Copy = {
     { year: "2025", type: "release", scope: "formacao", msg: "conclui Bacharelado em Ciência da Computação na UNIFOR (TCC: YOLOv11, mAP@50 0,696)" },
     { year: "2024", type: "feat", scope: "sandie", msg: "jan–dez/2024: Desenvolvedor Web freelancer (cliente Sandie), em paralelo ao Christus", job: 4 },
     { year: "2024", type: "feat", scope: "christus", msg: "set/2024: promovido a Desenvolvedor de Software Full Stack II no Colégio Christus", job: 1 },
-    { year: "2023", type: "feat", scope: "christus", msg: "jan/2023: efetivado como Desenvolvedor de Software Full Stack I no Colégio Christus", job: 2 },
+    { year: "2023", type: "feat", scope: "christus", msg: "out/2023: efetivado como Desenvolvedor de Software Full Stack I no Colégio Christus", job: 2 },
     { year: "2022", type: "feat", scope: "christus", msg: "abr/2022: começa como Estagiário de Desenvolvimento de Software no Colégio Christus", job: 3 },
     { year: "2022", type: "chore", scope: "formacao", msg: "init: Ciência da Computação na UNIFOR" },
+    { year: "2021", type: "feat", scope: "freelance", msg: "mar/2021: começa como desenvolvedor freelancer", job: 5 },
   ],
   toolbox: [
     { group: "Linguagens", items: ["Java", "Go", "Python", "TypeScript", "JavaScript", "C#", "C", "Clojure (por diversão)"] },
@@ -367,7 +376,7 @@ export const pt: Copy = {
   ],
   labels: ["backend", "ia-aplicada", "legado", "liderança"],
   checklist: [
-    "4+ anos de experiência, de estagiário em 2022 a engenheiro sênior",
+    "4+ anos de experiência, de freelancer em 2021 a engenheiro sênior",
     "Microsserviços em Java (Spring Boot) e Go, com APIs REST/gRPC",
     "IA aplicada em produção: agentes LLM, BERTimbau, MCP, OCR, ICR e TTS",
     "Mestrado em andamento e duas apresentações orais aceitas (UNIFOR, out/2026)",
