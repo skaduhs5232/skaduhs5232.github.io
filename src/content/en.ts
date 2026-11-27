@@ -91,11 +91,11 @@ export const en: Copy = {
   meta: {
     title: "Thiago Sampaio · Backend Software Engineer",
     description:
-      "Thiago de Oliveira Sampaio, backend software engineer in Fortaleza, Brazil. Java, Spring Boot, Go, microservices, legacy modernization, technical leadership and applied AI (LLM agents). 5+ years.",
+      "Thiago de Oliveira Sampaio, backend software engineer in Fortaleza, Brazil. Java, Spring Boot, Go, microservices, legacy modernization, technical leadership and applied AI (LLM agents). 4+ years.",
   },
   role: "Backend Software Engineer",
   bio: [
-    "Software engineer with 5+ years of experience (since 2021; on product teams since 2023), focused on backend: Java (Spring Boot), Go, microservices and REST/gRPC APIs. I work on legacy modernization, technical leadership and applied AI, including LLM agents running in production.",
+    "Software engineer with 4+ years of experience (since 2022), focused on backend: Java (Spring Boot), Go, microservices and REST/gRPC APIs. I work on legacy modernization, technical leadership and applied AI, including LLM agents running in production.",
     "Since June 2026 I have been a Senior Software Engineer at S4E, technically leading a team of 5 modernizing a legacy ERP: AS-IS/TO-BE, target architecture, ADRs and API contracts. Before that, at Colégio Christus, I grew from intern to Full Stack Developer II and designed microservices for Exitus, a multi-tenant education ecosystem with 12 modules serving about 11,000 students at Christus and 3 other schools. I hold a B.Sc. in Computer Science and I'm an M.Sc. candidate in Applied Informatics at UNIFOR (2026–2027), researching river-basin allometry.",
   ],
   now: [
@@ -296,7 +296,7 @@ export const en: Copy = {
       ],
     },
     {
-      period: "Oct 2023 — Sep 2024",
+      period: "Jan 2023 — Sep 2024",
       role: "Full Stack Software Developer I",
       org: "Colégio Christus",
       points: [
@@ -305,21 +305,21 @@ export const en: Copy = {
       ],
     },
     {
-      period: "Mar 2023 — Sep 2023",
+      period: "Apr 2022 — Jan 2023",
       role: "Software Development Intern",
       org: "Colégio Christus",
       points: [
         "Optimized REST APIs (Spring Boot) and PostgreSQL queries on high-volume endpoints.",
         "Delivered features with Angular, React and Vue in biweekly cycles, validated by stakeholders.",
-        "Hired as Full Stack Developer I at the end of the internship.",
+        "Hired as Full Stack Developer I in Jan 2023.",
       ],
     },
     {
-      period: "Mar 2021 — Mar 2023",
+      period: "Jan 2024 — Dec 2024",
       role: "Web Developer (Freelance)",
       org: "Sandie",
       points: [
-        "Built and maintained Sandie's website end to end: design, front end and back end, hosting, technical SEO, performance, responsiveness and support.",
+        "In parallel with Colégio Christus, built and maintained Sandie's website end to end: design, front end and back end, hosting, technical SEO, performance, responsiveness and support.",
       ],
     },
   ],
@@ -331,11 +331,11 @@ export const en: Copy = {
     { year: "2026", type: "feat", scope: "s4e", msg: "Jun 2026: Senior Software Engineer at S4E, technically leading a team of 5 on the legacy ERP modernization", job: 0 },
     { year: "2026", type: "feat", scope: "masters", msg: "start M.Sc. in Applied Informatics (UNIFOR, 2026–2027): river-basin allometry" },
     { year: "2025", type: "release", scope: "degree", msg: "complete B.Sc. in Computer Science at UNIFOR (thesis: YOLOv11, mAP@50 0.696)" },
+    { year: "2024", type: "feat", scope: "sandie", msg: "Jan–Dec 2024: freelance web developer (client Sandie), in parallel with Christus", job: 4 },
     { year: "2024", type: "feat", scope: "christus", msg: "Sep 2024: promoted to Full Stack Software Developer II at Colégio Christus", job: 1 },
-    { year: "2023", type: "feat", scope: "christus", msg: "Oct 2023: hired as Full Stack Software Developer I at Colégio Christus", job: 2 },
-    { year: "2023", type: "feat", scope: "christus", msg: "Mar 2023: start as Software Development Intern at Colégio Christus", job: 3 },
+    { year: "2023", type: "feat", scope: "christus", msg: "Jan 2023: hired as Full Stack Software Developer I at Colégio Christus", job: 2 },
+    { year: "2022", type: "feat", scope: "christus", msg: "Apr 2022: start as Software Development Intern at Colégio Christus", job: 3 },
     { year: "2022", type: "chore", scope: "degree", msg: "init: Computer Science at UNIFOR" },
-    { year: "2021", type: "feat", scope: "sandie", msg: "Mar 2021: start as a freelance web developer (client Sandie)", job: 4 },
   ],
   toolbox: [
     { group: "Languages", items: ["Java", "Go", "Python", "TypeScript", "JavaScript", "C#", "C", "Clojure (for fun)"] },
@@ -367,7 +367,7 @@ export const en: Copy = {
   ],
   labels: ["backend", "applied-ai", "legacy", "leadership"],
   checklist: [
-    "5+ years of experience, from freelance in 2021 to senior engineer",
+    "4+ years of experience, from intern in 2022 to senior engineer",
     "Microservices in Java (Spring Boot) and Go, with REST/gRPC APIs",
     "Applied AI in production: LLM agents, BERTimbau, MCP, OCR, ICR and TTS",
     "M.Sc. in progress and two oral presentations accepted (UNIFOR, Oct 2026)",
