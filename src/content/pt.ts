@@ -315,19 +315,11 @@ export const pt: Copy = {
       ],
     },
     {
-      period: "jan/2024 — dez/2024",
+      period: "mar/2021 — mar/2023",
       role: "Desenvolvedor Web (Freelance)",
       org: "Sandie",
       points: [
-        "Em paralelo ao Colégio Christus, criei e mantive o site da Sandie de ponta a ponta: design, front-end e back-end, hospedagem, SEO técnico, desempenho, responsividade e suporte.",
-      ],
-    },
-    {
-      period: "a partir de mar/2021",
-      role: "Desenvolvedor (Freelance)",
-      org: "Freelance",
-      points: [
-        "Trabalhos como desenvolvedor freelancer antes de entrar no Colégio Christus.",
+        "Criei e mantive o site da Sandie de ponta a ponta: design, front-end e back-end, hospedagem, SEO técnico, desempenho, responsividade e suporte.",
       ],
     },
   ],
@@ -339,12 +331,11 @@ export const pt: Copy = {
     { year: "2026", type: "feat", scope: "s4e", msg: "jun/2026: Engenheiro de Software Sênior na S4E, liderando um time de 5 na modernização do ERP legado", job: 0 },
     { year: "2026", type: "feat", scope: "mestrado", msg: "inicia Mestrado em Informática Aplicada (UNIFOR, 2026–2027): alometria de bacias hidrográficas" },
     { year: "2025", type: "release", scope: "formacao", msg: "conclui Bacharelado em Ciência da Computação na UNIFOR (TCC: YOLOv11, mAP@50 0,696)" },
-    { year: "2024", type: "feat", scope: "sandie", msg: "jan–dez/2024: Desenvolvedor Web freelancer (cliente Sandie), em paralelo ao Christus", job: 4 },
     { year: "2024", type: "feat", scope: "christus", msg: "set/2024: promovido a Desenvolvedor de Software Full Stack II no Colégio Christus", job: 1 },
     { year: "2023", type: "feat", scope: "christus", msg: "out/2023: efetivado como Desenvolvedor de Software Full Stack I no Colégio Christus", job: 2 },
     { year: "2022", type: "feat", scope: "christus", msg: "abr/2022: começa como Estagiário de Desenvolvimento de Software no Colégio Christus", job: 3 },
     { year: "2022", type: "chore", scope: "formacao", msg: "init: Ciência da Computação na UNIFOR" },
-    { year: "2021", type: "feat", scope: "freelance", msg: "mar/2021: começa como desenvolvedor freelancer", job: 5 },
+    { year: "2021", type: "feat", scope: "sandie", msg: "mar/2021: começa como Desenvolvedor Web freelancer (cliente Sandie)", job: 4 },
   ],
   toolbox: [
     { group: "Linguagens", items: ["Java", "Go", "Python", "TypeScript", "JavaScript", "C#", "C", "Clojure (por diversão)"] },

@@ -315,19 +315,11 @@ export const en: Copy = {
       ],
     },
     {
-      period: "Jan 2024 — Dec 2024",
+      period: "Mar 2021 — Mar 2023",
       role: "Web Developer (Freelance)",
       org: "Sandie",
       points: [
-        "In parallel with Colégio Christus, built and maintained Sandie's website end to end: design, front end and back end, hosting, technical SEO, performance, responsiveness and support.",
-      ],
-    },
-    {
-      period: "From Mar 2021",
-      role: "Developer (Freelance)",
-      org: "Freelance",
-      points: [
-        "Freelance developer work before joining Colégio Christus.",
+        "Built and maintained Sandie's website end to end: design, front end and back end, hosting, technical SEO, performance, responsiveness and support.",
       ],
     },
   ],
@@ -339,12 +331,11 @@ export const en: Copy = {
     { year: "2026", type: "feat", scope: "s4e", msg: "Jun 2026: Senior Software Engineer at S4E, technically leading a team of 5 on the legacy ERP modernization", job: 0 },
     { year: "2026", type: "feat", scope: "masters", msg: "start M.Sc. in Applied Informatics (UNIFOR, 2026–2027): river-basin allometry" },
     { year: "2025", type: "release", scope: "degree", msg: "complete B.Sc. in Computer Science at UNIFOR (thesis: YOLOv11, mAP@50 0.696)" },
-    { year: "2024", type: "feat", scope: "sandie", msg: "Jan–Dec 2024: freelance web developer (client Sandie), in parallel with Christus", job: 4 },
     { year: "2024", type: "feat", scope: "christus", msg: "Sep 2024: promoted to Full Stack Software Developer II at Colégio Christus", job: 1 },
     { year: "2023", type: "feat", scope: "christus", msg: "Oct 2023: hired as Full Stack Software Developer I at Colégio Christus", job: 2 },
     { year: "2022", type: "feat", scope: "christus", msg: "Apr 2022: start as Software Development Intern at Colégio Christus", job: 3 },
     { year: "2022", type: "chore", scope: "degree", msg: "init: Computer Science at UNIFOR" },
-    { year: "2021", type: "feat", scope: "freelance", msg: "Mar 2021: starts as a freelance developer", job: 5 },
+    { year: "2021", type: "feat", scope: "sandie", msg: "Mar 2021: start as a freelance web developer (client Sandie)", job: 4 },
   ],
   toolbox: [
     { group: "Languages", items: ["Java", "Go", "Python", "TypeScript", "JavaScript", "C#", "C", "Clojure (for fun)"] },
